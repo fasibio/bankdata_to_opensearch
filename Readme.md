@@ -1,6 +1,6 @@
 # Bankdata to local opensearch
 
-Proosle: Start with [nono](https://nono.sh) to shrink communication.
+recommendation: Start with [nono](https://nono.sh) to shrink communication.
 
 Example Profile file:
 
