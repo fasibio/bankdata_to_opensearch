@@ -1,0 +1,4 @@
+data/*
+OLLAMA-SETUP.md
+opensearch_dashboards.yml
+gomake.yml

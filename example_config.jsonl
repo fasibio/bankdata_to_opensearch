@@ -1,0 +1,2 @@
+{"blz":"123", "account_id":"online banking user", "pin":"online banking pin","fetch_accounts_ibans":["ibans at account which should be fetched"]}
+{"blz":"432", "account_id":"other online banking user", "pin":"online banking pin","fetch_accounts_ibans":["ibans at account which should be fetched"]}
