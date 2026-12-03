@@ -25,3 +25,9 @@ Example Profile file:
   }
 }
 ```
+
+and start with
+
+```
+nono run --profile bank-go --allow-cwd -- go run . fetch --configfile ~/your_config.jsonl
+```
